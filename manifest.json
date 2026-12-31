@@ -1,0 +1,12 @@
+{
+  "title": "Theme",
+  "name": "sadik1121",
+  "version": "1.0.0",
+  "size": "content",
+  "actions": [
+    "theme"
+  ],
+  "origin": {
+    "taskId": "a5eb65d2"
+  }
+}
